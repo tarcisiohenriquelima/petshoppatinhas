@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet Shop Patinhas</title>
+  <!-- EXERCÍCIO: não altere este HTML. Todo o trabalho é no arquivo style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Pet Shop Patinhas</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#precos">Preços</a>
+      <a href="#agendar">Agendar</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="sobre">
+    <h2>Cuidado e carinho para o seu melhor amigo</h2>
+    <p>Banho, tosa e consulta veterinária em um só lugar, desde 2015.</p>
+    <img src="foto.svg" alt="Cachorro feliz">
+  </section>
+
+  <main>
+    <section id="servicos">
+      <h2>Nossos serviços</h2>
+      <div class="servicos">
+        <div class="servico">
+          <h3>Banho</h3>
+          <p>Shampoo especial e secagem suave.</p>
+        </div>
+        <div class="servico">
+          <h3>Tosa</h3>
+          <p>Cortes higiênicos e estéticos.</p>
+        </div>
+        <div class="servico">
+          <h3>Consulta</h3>
+          <p>Veterinários de plantão todos os dias.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="precos">
+      <h2>Tabela de preços</h2>
+      <table>
+        <tr><th>Serviço</th><th>Porte pequeno</th><th>Porte grande</th></tr>
+        <tr><td>Banho</td><td>R$ 40,00</td><td>R$ 70,00</td></tr>
+        <tr><td>Tosa</td><td>R$ 50,00</td><td>R$ 90,00</td></tr>
+        <tr><td>Consulta</td><td>R$ 120,00</td><td>R$ 120,00</td></tr>
+      </table>
+    </section>
+
+    <section id="agendar">
+      <h2>Agende um horário</h2>
+      <form>
+        <input type="text" placeholder="Nome do tutor">
+        <input type="text" placeholder="Nome do pet">
+        <input type="email" placeholder="E-mail">
+        <button type="button">Agendar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Pet Shop Patinhas · Rua das Flores, 123</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
